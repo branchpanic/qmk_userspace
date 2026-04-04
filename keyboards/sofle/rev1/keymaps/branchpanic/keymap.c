@@ -6,9 +6,9 @@
 
 enum sofle_layers {
     _QWERTY,
-    _LOWER, // Characters
-    _RAISE, // Functions
-    _ADJUST,
+    _LOWER,  // Characters
+    _RAISE,  // Functions
+    _ADJUST, // Mouse and misc
 };
 
 #ifdef ENCODER_MAP_ENABLE

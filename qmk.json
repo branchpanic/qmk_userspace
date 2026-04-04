@@ -1,6 +1,7 @@
 {
     "userspace_version": "1.1",
     "build_targets": [
-        ["sofle/rev1", "branchpanic"]
+        ["sofle/rev1", "branchpanic"],
+        ["inland/mk47", "branchpanic"]
     ]
 }
